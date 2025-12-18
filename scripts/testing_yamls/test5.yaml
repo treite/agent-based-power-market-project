@@ -1,0 +1,27 @@
+simulation:
+  start_date: "2023-01-05"
+  duration_days: 300
+  random_seed: 19
+  verbose: false
+  max_plots: 10
+  extreme_values_per_day: 0.005
+  constant_demand_mw: 150
+
+agents:
+  - type: wind
+    name: "WindFarm1"
+    installed_capacity_mw: 150
+    risk_tolerance: 0.5
+    strategy: 1.0
+
+  - type: wind
+    name: "WindFarm2"
+    installed_capacity_mw: 150
+    risk_tolerance: 0.5
+    strategy: 1.0
+
+  - type: hydro
+    name: "HydroPlant1"
+    installed_capacity_mw: 500
+    risk_tolerance: 1.0
+    strategy: 1.0
